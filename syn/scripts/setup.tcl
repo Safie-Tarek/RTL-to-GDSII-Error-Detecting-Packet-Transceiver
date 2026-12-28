@@ -1,4 +1,3 @@
-# ===== EDIT THIS FILE ONLY: match it to the library on your VM =====
 set TOP        packet_transceiver_top
 set RTL_DIR    ../rtl
 set RTL_FILES  [list parity_gen.v syndrome_check.v tx.v rx.v packet_transceiver_top.v]
@@ -14,4 +13,4 @@ set DRIVE_CELL NBUFFX2_RVT
 set DRIVE_PIN  Y
 set OUT_LOAD   5
 
-set CLK_PERIOD 10.0   ;# ns, 100 MHz (same as your testbenches)
+set CLK_PERIOD 10.0   ;# ns, 100 MHz (same as our testbenches)
